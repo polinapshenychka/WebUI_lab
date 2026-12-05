@@ -1,0 +1,125 @@
+:root {
+  --bg: #15151e;
+  --card: #1f1f2b;
+  --text: #f4f4f4;
+  --muted: #a5a5b5;
+  --accent: #e10600;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  border-top: 8px solid var(--accent);
+  border-right: 8px solid var(--accent);
+  border-top-right-radius: 24px;
+  padding: 12px 16px 0 0;
+  font-style: italic;
+  text-transform: uppercase;
+}
+
+h2 {
+  margin-top: 40px;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+.search-row {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #44445a;
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+#status {
+  min-height: 1.5em;
+  color: var(--muted);
+}
+
+#saved-empty {
+  color: var(--muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border-left: 5px solid var(--accent);
+  border-radius: 8px;
+  background: var(--card);
+}
+
+.card p,
+.card h3 {
+  margin: 0;
+}
+
+.position {
+  font-size: 2rem;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.team {
+  color: var(--muted);
+}
+
+.card button {
+  margin-top: auto; 
+}

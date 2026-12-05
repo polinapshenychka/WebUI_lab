@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport">
+  <title>Формула-1 - Залік пілотів</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Формула-1 - Залік пілотів</h1>
+
+    <form id="search-form">
+      <label for="q">Прізвище пілота (латиницею)</label>
+      <div class="search-row">
+        <input id="q" name="q" required autocomplete="off" placeholder="Наприклад: ver">
+        <button type="submit" id="search-button">Знайти</button>
+      </div>
+    </form>
+
+    <p id="status"></p>
+    <button type="button" id="retry" hidden>Ще раз</button>
+
+    <section id="results" class="cards"></section>
+
+    <h2>Улюблене</h2>
+    <p id="saved-empty">Поки що нікого не додано.</p>
+    <section id="saved" class="cards"></section>
+  </main>
+</body>
+</html>
